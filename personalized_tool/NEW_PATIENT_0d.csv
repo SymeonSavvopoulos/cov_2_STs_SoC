@@ -1,0 +1,22 @@
+Feature,Units,Value at 0 day
+Age,"0<50 years, 1>=50 years",1
+Gender,"1: Female, 2: Male",2
+Karnofsky Score,1:100–90; 2:80–70; 3:60–50,3
+Comorbidities,"0: none, 1: ?1",0
+CoV-2-nAbs,µg/mL,0
+IFN-?,pg/mL,21.09818407
+IL-10,pg/mL,11.91
+IL-2,pg/mL,13.15799646
+IL-6,pg/mL,41.06606045
+TNF-?,pg/mL,27.21045016
+CD3,cells/?L ,495
+CD4,cells/?L ,232.522
+CD56,cells/?L ,156
+CD8,cells/?L ,228.724
+CoV-2-STs,SFCs/10^5 PBMCs,75
+CPK,units/L,278
+CRP,g/dL,3.65
+DD,?g/mL,0.6
+Ferrit,ng/mL,175.3
+LDH,units/L,297
+WBC,×1000 cells/µL,6.86
